@@ -8,9 +8,9 @@ let result2 = ref("")
 let dayInput = ref("")
 const daySolverStore = useDaySolverStore()
 
-function submit() {
-  result1.value = daySolverStore.daySolver?.compute1(dayInput.value)
-  result2.value = daySolverStore.daySolver?.compute2(dayInput.value)
+async function submit() {
+  result1.value = await daySolverStore.daySolver?.compute1(dayInput.value)
+  result2.value = await daySolverStore.daySolver?.compute2(dayInput.value)
 }
 
 

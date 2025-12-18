@@ -13,6 +13,6 @@ export abstract class DaySolver {
         return str.trimEnd();
     }
 
-    abstract compute1(input: string): any;
-    abstract compute2(input: string): any;
+    abstract compute1(input: string): Promise<any>;
+    abstract compute2(input: string): Promise<any>;
 }
