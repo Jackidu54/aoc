@@ -13,7 +13,6 @@ async function submit() {
   result2.value = await daySolverStore.daySolver?.compute2(dayInput.value)
 }
 
-
 function fetchInput() {
   daySolverStore.daySolver?.fetch().then(txt => dayInput.value = txt).then(submit)
 }
@@ -26,6 +25,9 @@ function fetchInput() {
     <textarea v-model="dayInput" @change="submit" class="textarea" :disabled="!daySolverStore.daySolverAvailable"></textarea>
     <div>{{ daySolverStore.daySolverAvailable ? result1 : "Aucun solveur pour cette date" }}</div>
     <div>{{ daySolverStore.daySolverAvailable ? result2 : "" }}</div>
+    <div v-if="daySolverStore.dayVisu">
+      <component :is="daySolverStore.dayVisu" :dayInput="dayInput"></component>
+    </div>
   </div>
 
 </template>
