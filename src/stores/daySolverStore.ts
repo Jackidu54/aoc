@@ -23,6 +23,18 @@ import {D202510} from "../code/Days/2025/D202510.ts";
 import {D202511} from "../code/Days/2025/D202511.ts";
 import {D202512} from "../code/Days/2025/D202512.ts";
 import D202501V from "../components/Visuals/D202501V.vue";
+import {D202601} from "../code/Days/2026/D202601.ts";
+import {D202602} from "../code/Days/2026/D202602.ts";
+import {D202603} from "../code/Days/2026/D202603.ts";
+import {D202604} from "../code/Days/2026/D202604.ts";
+import {D202605} from "../code/Days/2026/D202605.ts";
+import {D202606} from "../code/Days/2026/D202606.ts";
+import {D202607} from "../code/Days/2026/D202607.ts";
+import {D202608} from "../code/Days/2026/D202608.ts";
+import {D202609} from "../code/Days/2026/D202609.ts";
+import {D202610} from "../code/Days/2026/D202610.ts";
+import {D202611} from "../code/Days/2026/D202611.ts";
+import {D202612} from "../code/Days/2026/D202612.ts";
 
 export const useDaySolverStore = defineStore('daySolver', () => {
 
@@ -61,6 +73,21 @@ export const useDaySolverStore = defineStore('daySolver', () => {
             case "202510": return new D202510(date);
             case "202511": return new D202511(date);
             case "202512": return new D202512(date);
+
+
+
+            case "20261": return new D202601(date);
+            case "20262": return new D202602(date);
+            case "20263": return new D202603(date);
+            case "20264": return new D202604(date);
+            case "20265": return new D202605(date);
+            case "20266": return new D202606(date);
+            case "20267": return new D202607(date);
+            case "20268": return new D202608(date);
+            case "20269": return new D202609(date);
+            case "202610": return new D202610(date);
+            case "202611": return new D202611(date);
+            case "202612": return new D202612(date);
             default: return null
         }
     }
